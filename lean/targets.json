@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-101214-D504-ConsecutiveTriangleRamseyNumberGapsHaveBoundedDrops",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9c62dac6298696d24185a4dc346b76d1dba52c13c325b1bf229d0d4886a9d5a4",
+      "source": {
+        "revision": "374f2e519c2356c50075515b13942e042b0e5c75",
+        "path": "README.md",
+        "sha256": "a8be80e2c122d4369e71d64f3f3c610b1df502160c757e920f03925f87d15a37",
+        "authors": [
+          "Rujie Zhu",
+          "Xiaodong Xu",
+          "Stanisław Radziszowski"
+        ],
+        "locator": "arXiv:1507.01133v1, Section 5, printed p. 7, Conjecture 9 (HTML S5.p4).",
+        "prior_credit": "Zhu, Xu and Radziszowski pose the bounded-drop conjecture in their 2015 preprint. Their Theorem 10 derives the sublinearity of the consecutive gaps assuming Conjecture 9."
+      },
+      "reading": {
+        "en": {
+          "statement": "Prove or disprove that there exists an integer $d\\ge 2$ such that for every integer $s\\ge 2$,\n\n$$\\Delta_s-\\Delta_{s+1}\\le d.$$",
+          "title": "Zhu, Xu and Radziszowski’s bounded-drop conjecture for triangle Ramsey gaps",
+          "value": "The Lean target makes the signed drop and its direction explicit. One integer bound works uniformly from index two onward."
+        },
+        "zh": {
+          "statement": "证明或否证存在整数 $d\\ge 2$，使得对所有整数 $s\\ge 2$，都有\n\n$$\\Delta_s-\\Delta_{s+1}\\le d.$$",
+          "title": "Zhu、Xu 与 Radziszowski 关于三角拉姆齐数相邻差值降幅有界的猜想",
+          "value": "Lean 命题明确给出有符号降幅的方向，并要求同一个整数上界适用于从二开始的每个下标。"
+        }
+      }
+    }
+  }
 }
